@@ -8,7 +8,7 @@ Currently working as a **Senior Engineer**, contributing to infrastructure proje
 
 I enjoy exploring how technology can improve traditional engineering workflows — from developing Revit automation tools to building web-based applications.
 
-🌐 **Personal Website:** https://pradul-p.github.io/  
+🌐 **Personal Website:** https://pradulp.github.io/  
 🚀 **LUDARP – Engineering & Technology:** https://pradul-p.github.io/Ludarp.Civil/  
 💼 **LinkedIn:** https://linkedin.com/in/pradul
 
